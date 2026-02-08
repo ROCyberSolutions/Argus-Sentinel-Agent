@@ -1,0 +1,9 @@
+{
+  "name": "ARGUS - REAL CORE",
+  "description": "Autonomous OSINT & Security Research Platform. No simulations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
